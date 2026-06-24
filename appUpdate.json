@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-06-24T17:35:06.075Z",
+  "path": "appUpdate",
+  "data": {
+    "downloadUrl": "https://github.com/abdussamedak99/Nexus-Yamalar/releases/download/Nexus-Uygulama/Nexus-Ceviri-Update-1.0.6.zip",
+    "fileName": "Nexus-Ceviri-Update-1.0.6.zip",
+    "githubAsset": "Nexus-Ceviri-Update-1.0.6.zip",
+    "githubOwner": "abdussamedak99",
+    "githubRepo": "Nexus-Yamalar",
+    "githubTag": "Nexus-Uygulama",
+    "hostingProvider": "github",
+    "installerUrl": "https://github.com/abdussamedak99/Nexus-Yamalar/releases/download/Nexus-Uygulama/Nexus-Ceviri-Update-1.0.6.zip",
+    "mode": "required",
+    "notes": "Kullanıcı Kartı yeri değişti\nanasayfa vede kütüphane kısmı biraz değişti",
+    "provider": "github",
+    "publishedAt": 1779743856690,
+    "version": "1.0.6"
+  }
+}

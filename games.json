@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-06-24T17:35:06.075Z",
+  "path": "games",
+  "data": {
+    "-OtPiBv7AsTXOdd5l2s-": {
+      "category": "Macera, Platform",
+      "categoryKey": "adventure",
+      "categoryKeys": [
+        "adventure",
+        "platform"
+      ],
+      "categoryLabel": "Macera, Platform",
+      "createdAt": 1779638526197,
+      "deltaDownloadUrl": "",
+      "description": "TowerFall’un yaratıcıları tarafından üretilmiş bu süper ötesi platform oyununda Madeline’in Celeste Dağı’nın zirvesine yaptığı yolculuğunda içindeki şeytanlarla savaşmasına yardımcı ol. Elle üretilmiş yüzlerce mücadeleyi geç, çetrefilli sırları gün yüzüne çıkar ve dağın gizemini gözler önüne ser.",
+      "dlcs": "",
+      "downloadUrl": "https://github.com/abdussamedak99/Nexus-Yamalar/releases/download/Yamalar/Celeste_v.1.0.0.zip",
+      "exeName": "Celeste.exe, Celeste",
+      "finishDate": "24 Mayıs 2026",
+      "gallery": [
+        "https://drive.google.com/thumbnail?id=1DwbSvwDtPYGXVxefl9JbFIGGyS6ytxJ_&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1VYRJSUvbEnFSYp0DS7jFssiZfKKC1S8t&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1hil82p2rCZhguHr_5hE59OhE7xD4SBe9&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1NZvirh5etjz5hMRYOby-ZZINsn1T5-nz&sz=w1600",
+        "https://drive.google.com/thumbnail?id=1nrNXexQAtCiDrr8zD1jnpWxZ-8fUzRfA&sz=w1600"
+      ],
+      "gameCategories": [
+        "adventure",
+        "platform"
+      ],
+      "gameCategory": "adventure",
+      "genre": "Macera, Platform",
+      "githubAsset": "Celeste_v.1.0.0.zip",
+      "githubOwner": "abdussamedak99",
+      "githubRepo": "Nexus-Yamalar",
+      "githubTag": "Yamalar",
+      "githubUpdateAsset": "",
+      "hostingProvider": "github",
+      "imgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Celeste_box_art_cropped.png/960px-Celeste_box_art_cropped.png",
+      "installNote": "",
+      "notesUrl": "",
+      "patchNotes": "Türkçe Font Eklendi",
+      "tags": [
+        "adventure",
+        "platform",
+        "Macera",
+        "Platform"
+      ],
+      "title": "Celeste",
+      "titleLower": "celeste",
+      "updateDownloadUrl": "",
+      "updatedAt": 1781205197452,
+      "version": "Her Sürüm",
+      "videoUrl": "https://ia903108.us.archive.org/14/items/2026-05-24-18-50-37/2026-05-24%2018-50-37.mp4"
+    }
+  }
+}

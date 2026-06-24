@@ -1,0 +1,14 @@
+{
+  "generatedAt": "2026-06-24T17:35:06.075Z",
+  "path": "posters",
+  "data": {
+    "slot_1": {
+      "imgUrl": "https://images7.alphacoders.com/901/thumb-1920-901149.png",
+      "targetGameKey": "-OtPiBv7AsTXOdd5l2s-",
+      "targetGameTitle": "Celeste",
+      "targetType": "game",
+      "targetUrl": "nexus://game/-OtPiBv7AsTXOdd5l2s-",
+      "title": "V1.0.0 Yayınlandı"
+    }
+  }
+}

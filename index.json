@@ -1,0 +1,9 @@
+{
+  "generatedAt": "2026-06-24T17:35:06.075Z",
+  "files": {
+    "games": "games.json",
+    "posters": "posters.json",
+    "homeSideMenu": "homeSideMenu.json",
+    "appUpdate": "appUpdate.json"
+  }
+}

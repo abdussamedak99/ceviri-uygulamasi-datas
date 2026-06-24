@@ -1,0 +1,38 @@
+{
+  "generatedAt": "2026-06-24T17:35:06.075Z",
+  "path": "homeSideMenu",
+  "data": {
+    "news": {
+      "body": "",
+      "date": "Sistem Duyurusu",
+      "title": "Tek Tıkla Kurulum Aktif!"
+    },
+    "newsList": [
+      {
+        "body": "",
+        "date": "Sistem Duyurusu",
+        "title": "Tek Tıkla Kurulum Aktif!"
+      }
+    ],
+    "statuses": [
+      {
+        "buttonText": "Kontrol Ediliyor",
+        "color": "primary",
+        "percent": 95,
+        "title": "CrossCode"
+      },
+      {
+        "buttonText": "Tamamlandı",
+        "color": "success",
+        "percent": 100,
+        "title": "Celeste"
+      },
+      {
+        "buttonText": "Başlanmadı",
+        "color": "primary",
+        "percent": 0,
+        "title": "The Come 2"
+      }
+    ]
+  }
+}
